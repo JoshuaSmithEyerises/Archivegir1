@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styling - crucifixcreations</title>
+    <link rel="icon" href="logo.jpg" type="image/jpeg">
+    <link rel="apple-touch-icon" href="logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Courier+Prime:wght@400;700&family=Pinyon+Script&display=swap"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-transition"></div>
+
+    <button class="logo-trigger" id="menuToggle" aria-label="Open site menu" aria-expanded="false" aria-controls="menuOverlay">
+        <img src="logo.jpg" alt="crucifixcreations logo">
+    </button>
+
+    <nav class="menu-overlay" id="menuOverlay" aria-hidden="true">
+        <div class="menu-shell">
+            <div class="menu-copy">
+                <div>
+                    <p class="menu-eyebrow">menu</p>
+                    <div class="menu-links">
+                        <a href="index.html" data-menu-link="home">home</a>
+
+                        <div class="menu-item-with-submenu">
+                            <button id="portfolioToggle">portfolio</button>
+                            <div class="menu-submenu" id="portfolioSubmenu">
+                                <a href="photography.html">photography</a>
+                                <a href="short-films.html">short films</a>
+                                <a href="sculpture.html">sculpture</a>
+                                <a href="prints.html">prints</a>
+                                <a href="paintings.html">paintings</a>
+                                <a href="drawings.html">drawings</a>
+                            </div>
+                        </div>
+
+                        <div class="menu-item-with-submenu">
+                            <button id="aboutToggle">about</button>
+                            <div class="menu-submenu" id="aboutSubmenu">
+                                <a href="art-direction.html">art direction</a>
+                                <a href="modeling.html">modeling</a>
+                                <a href="styling.html">styling</a>
+                            </div>
+                        </div>
+
+                        <div class="menu-item-with-submenu">
+                            <button id="commercialToggle">commercial</button>
+                            <div class="menu-submenu" id="commercialSubmenu">
+                                <a href="photo-prints.html">photo prints</a>
+                                <a href="video-prints.html">video prints</a>
+                            </div>
+                        </div>
+
+                        <a href="cv.html" data-menu-link="cv">cv</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-detail">
+                <div class="menu-note">
+                    <p>
+                        photos, films, sculpture, press, and everything else in one place.
+                    </p>
+                </div>
+                <div class="menu-socials">
+                    <a class="ghost-pill" href="https://www.instagram.com/crucifixcreations/" target="_blank" rel="noopener noreferrer">art ig</a>
+                    <a class="ghost-pill" href="https://www.instagram.com/basedkatieee/" target="_blank" rel="noopener noreferrer">main ig</a>
+                    <a class="ghost-pill" href="https://www.linkedin.com/in/kaitlyn-steffke-9ba66718a/" target="_blank" rel="noopener noreferrer">linkedin</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="floating-note left">crucifixcreations</div>
+    <div class="floating-note right">take what resonates and leave the rest</div>
+
+    <main>
+        <section>
+            <div class="section-shell">
+                <div class="section-heading">
+                    <p class="section-kicker">About</p>
+                    <h1 class="section-title">Styling</h1>
+                    <p class="section-subtitle">
+                        Fashion styling and wardrobe services.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div>
+            <div class="footer-brand">crucifixcreations</div>
+            <p class="footer-note">photos, films, sculpture, and press</p>
+        </div>
+
+        <div class="footer-links">
+            <a class="ghost-pill" href="index.html">home</a>
+            <a class="ghost-pill" href="about.html">about</a>
+            <a class="ghost-pill" href="https://www.instagram.com/crucifixcreations/" target="_blank" rel="noopener noreferrer">instagram</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
